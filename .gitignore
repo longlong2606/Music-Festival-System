@@ -1,0 +1,19 @@
+# .NET / Visual Studio build & user artifacts
+bin/
+obj/
+.vs/
+.dotnet/
+.vscode/
+packages/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.log
+*.tmp
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
